@@ -1,0 +1,14 @@
+{
+  "sharedAssets": {
+    "SMTEndCar_LOD1_BaseColor.png": "SMTEndCar_BaseColor.png",
+    "SMTEndCar_LOD1_ControlMask.png": "SMTEndCar_ControlMask.png",
+    "SMTEndCar_LOD1_Emissive.png": "SMTEndCar_Emissive.png",
+    "SMTEndCar_LOD1_MaskMap.png": "SMTEndCar_MaskMap.png",
+    "SMTEndCar_LOD1_Normal.png": "SMTEndCar_Normal.png",
+    "SMTEndCar_LOD2_BaseColor.png": "SMTEndCar_BaseColor.png",
+    "SMTEndCar_LOD2_ControlMask.png": "SMTEndCar_ControlMask.png",
+    "SMTEndCar_LOD2_Emissive.png": "SMTEndCar_Emissive.png",
+    "SMTEndCar_LOD2_MaskMap.png": "SMTEndCar_MaskMap.png",
+    "SMTEndCar_LOD2_Normal.png": "SMTEndCar_Normal.png"
+  }
+}

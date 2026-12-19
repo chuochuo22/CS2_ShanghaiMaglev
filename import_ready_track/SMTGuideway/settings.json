@@ -1,0 +1,15 @@
+{
+  "SurfacePostProcessor": {
+    "materialTemplate": "Curved"
+  },
+  "sharedAssets": {
+    "SMTGuideway_LOD1_BaseColor.png": "SMTGuideway_BaseColor.png",
+    "SMTGuideway_LOD1_ControlMask.png": "SMTGuideway_ControlMask.png",
+    "SMTGuideway_LOD1_MaskMap.png": "SMTGuideway_MaskMap.png",
+    "SMTGuideway_LOD1_Normal.png": "SMTGuideway_Normal.png",
+    "SMTGuideway_LOD2_BaseColor.png": "SMTGuideway_BaseColor.png",
+    "SMTGuideway_LOD2_ControlMask.png": "SMTGuideway_ControlMask.png",
+    "SMTGuideway_LOD2_MaskMap.png": "SMTGuideway_MaskMap.png",
+    "SMTGuideway_LOD2_Normal.png": "SMTGuideway_Normal.png"
+  }
+}

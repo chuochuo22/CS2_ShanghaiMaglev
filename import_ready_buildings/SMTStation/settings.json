@@ -1,0 +1,46 @@
+{
+  "importMode": "Default",
+  "materialTemplate": "Default",
+  "sharedAssets": [
+    {
+      "fileName": "SMTStation_BaseColor.png",
+      "lod": "LOD1"
+    },
+    {
+      "fileName": "SMTStation_ControlMask.png",
+      "lod": "LOD1"
+    },
+    {
+      "fileName": "SMTStation_Emissive.png",
+      "lod": "LOD1"
+    },
+    {
+      "fileName": "SMTStation_MaskMap.png",
+      "lod": "LOD1"
+    },
+    {
+      "fileName": "SMTStation_Normal.png",
+      "lod": "LOD1"
+    },
+    {
+      "fileName": "SMTStation_BaseColor.png",
+      "lod": "LOD2"
+    },
+    {
+      "fileName": "SMTStation_ControlMask.png",
+      "lod": "LOD2"
+    },
+    {
+      "fileName": "SMTStation_Emissive.png",
+      "lod": "LOD2"
+    },
+    {
+      "fileName": "SMTStation_MaskMap.png",
+      "lod": "LOD2"
+    },
+    {
+      "fileName": "SMTStation_Normal.png",
+      "lod": "LOD2"
+    }
+  ]
+}

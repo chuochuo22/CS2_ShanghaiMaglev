@@ -1,0 +1,19 @@
+{
+  "sharedAssets": {
+    "SMTMidCar_BaseColor.png": "../SMTEndCar/SMTEndCar_BaseColor.png",
+    "SMTMidCar_ControlMask.png": "../SMTEndCar/SMTEndCar_ControlMask.png",
+    "SMTMidCar_Emissive.png": "../SMTEndCar/SMTEndCar_Emissive.png",
+    "SMTMidCar_MaskMap.png": "../SMTEndCar/SMTEndCar_MaskMap.png",
+    "SMTMidCar_Normal.png": "../SMTEndCar/SMTEndCar_Normal.png",
+    "SMTMidCar_LOD1_BaseColor.png": "../SMTEndCar/SMTEndCar_BaseColor.png",
+    "SMTMidCar_LOD1_ControlMask.png": "../SMTEndCar/SMTEndCar_ControlMask.png",
+    "SMTMidCar_LOD1_Emissive.png": "../SMTEndCar/SMTEndCar_Emissive.png",
+    "SMTMidCar_LOD1_MaskMap.png": "../SMTEndCar/SMTEndCar_MaskMap.png",
+    "SMTMidCar_LOD1_Normal.png": "../SMTEndCar/SMTEndCar_Normal.png",
+    "SMTMidCar_LOD2_BaseColor.png": "../SMTEndCar/SMTEndCar_BaseColor.png",
+    "SMTMidCar_LOD2_ControlMask.png": "../SMTEndCar/SMTEndCar_ControlMask.png",
+    "SMTMidCar_LOD2_Emissive.png": "../SMTEndCar/SMTEndCar_Emissive.png",
+    "SMTMidCar_LOD2_MaskMap.png": "../SMTEndCar/SMTEndCar_MaskMap.png",
+    "SMTMidCar_LOD2_Normal.png": "../SMTEndCar/SMTEndCar_Normal.png"
+  }
+}

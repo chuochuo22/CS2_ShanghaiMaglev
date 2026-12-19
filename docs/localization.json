@@ -1,0 +1,18 @@
+{
+  "en-US": {
+    "Assets.NAME[SMT_ShanghaiMaglev_5Car]": "Shanghai Maglev SMT (5-Car)",
+    "Assets.DESCRIPTION[SMT_ShanghaiMaglev_5Car]": "Transrapid 08 / SMT 5-car high-speed magnetic levitation trainset modeled after the Shanghai Maglev Line (Phase 1: vanilla subway network compatible without overhead catenaries, 300 km/h max design speed, 573 passengers).",
+    "Assets.NAME[SMTEndCar]": "Shanghai Maglev SMT End Car",
+    "Assets.DESCRIPTION[SMTEndCar]": "Streamlined Transrapid 08 end/cab car (27.196 m, 3.28 m width) for the Shanghai Maglev SMT trainset.",
+    "Assets.NAME[SMTMidCar]": "Shanghai Maglev SMT Middle Car",
+    "Assets.DESCRIPTION[SMTMidCar]": "Transrapid 08 intermediate passenger car (24.768 m, 3.28 m width) for the Shanghai Maglev SMT trainset."
+  },
+  "zh-HANS": {
+    "Assets.NAME[SMT_ShanghaiMaglev_5Car]": "上海磁浮列车 SMT（5节编组）",
+    "Assets.DESCRIPTION[SMT_ShanghaiMaglev_5Car]": "以德国 Transrapid 08 / 上海磁浮示范运营线（SMT）为原型的 5 节编组高速磁浮列车（第一阶段：严格适配原版无接触网地铁轨道与站台限界，最高设计时速 300 km/h，定员 573 人）。",
+    "Assets.NAME[SMTEndCar]": "上海磁浮 SMT 头车",
+    "Assets.DESCRIPTION[SMTEndCar]": "上海磁浮列车流线型端车/驾驶室车厢（车长 27.196 m，宽 3.28 m）。",
+    "Assets.NAME[SMTMidCar]": "上海磁浮 SMT 中间车",
+    "Assets.DESCRIPTION[SMTMidCar]": "上海磁浮列车中间客室车厢（车长 24.768 m，宽 3.28 m）。"
+  }
+}

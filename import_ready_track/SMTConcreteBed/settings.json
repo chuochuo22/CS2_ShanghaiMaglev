@@ -1,0 +1,19 @@
+{
+  "SurfacePostProcessor": {
+    "materialTemplate": "Curved"
+  },
+  "sharedAssets": {
+    "SMTConcreteBed_BaseColor.png": "../SMTGuideway/SMTGuideway_BaseColor.png",
+    "SMTConcreteBed_ControlMask.png": "../SMTGuideway/SMTGuideway_ControlMask.png",
+    "SMTConcreteBed_MaskMap.png": "../SMTGuideway/SMTGuideway_MaskMap.png",
+    "SMTConcreteBed_Normal.png": "../SMTGuideway/SMTGuideway_Normal.png",
+    "SMTConcreteBed_LOD1_BaseColor.png": "../SMTGuideway/SMTGuideway_BaseColor.png",
+    "SMTConcreteBed_LOD1_ControlMask.png": "../SMTGuideway/SMTGuideway_ControlMask.png",
+    "SMTConcreteBed_LOD1_MaskMap.png": "../SMTGuideway/SMTGuideway_MaskMap.png",
+    "SMTConcreteBed_LOD1_Normal.png": "../SMTGuideway/SMTGuideway_Normal.png",
+    "SMTConcreteBed_LOD2_BaseColor.png": "../SMTGuideway/SMTGuideway_BaseColor.png",
+    "SMTConcreteBed_LOD2_ControlMask.png": "../SMTGuideway/SMTGuideway_ControlMask.png",
+    "SMTConcreteBed_LOD2_MaskMap.png": "../SMTGuideway/SMTGuideway_MaskMap.png",
+    "SMTConcreteBed_LOD2_Normal.png": "../SMTGuideway/SMTGuideway_Normal.png"
+  }
+}
